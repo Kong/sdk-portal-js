@@ -1,3 +1,24 @@
+# v2.17.0 (Tue Dec 15 2026)
+
+#### 🚀 Enhancement
+
+- fix: axios-vulnerabilities [#127](https://github.com/Kong/sdk-portal-js/pull/127) ([@ValeryG](https://github.com/ValeryG))
+
+#### 🐛 Bug Fix
+
+- [StepSecurity] Apply security best practices [#135](https://github.com/Kong/sdk-portal-js/pull/135) ([@stepsecurity-app[bot]](https://github.com/stepsecurity-app[bot]))
+- Pin all GitHub Actions [#121](https://github.com/Kong/sdk-portal-js/pull/121) ([@mheap](https://github.com/mheap))
+- Security fix: INC-456 [#120](https://github.com/Kong/sdk-portal-js/pull/120) (ahmad.abedalqader@konghq.com)
+
+#### Authors: 4
+
+- [@stepsecurity-app[bot]](https://github.com/stepsecurity-app[bot])
+- [@ValeryG](https://github.com/ValeryG)
+- Ahmad Abedalqader ([@healthy-pod](https://github.com/healthy-pod))
+- Michael Heap ([@mheap](https://github.com/mheap))
+
+---
+
 # v2.16.0 (Fri Nov 29 2024)
 
 #### 🚀 Enhancement
